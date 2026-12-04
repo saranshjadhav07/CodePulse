@@ -28,13 +28,15 @@ fun openCodingProfile(
         val intent = Intent(
             Intent.ACTION_VIEW,
             Uri.parse(url)
-        )
+        ).apply {
+            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
 
         context.startActivity(intent)
     } catch (exception: Exception) {
         Toast.makeText(
             context,
-            "No browser found on this phone.",
+            "Could not open browser. Please check if a web browser is installed.",
             Toast.LENGTH_SHORT
         ).show()
     }

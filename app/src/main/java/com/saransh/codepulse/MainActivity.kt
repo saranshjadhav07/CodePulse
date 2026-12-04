@@ -2257,9 +2257,12 @@ private suspend fun fetchGithubData(
             )
         )
 
+        val rawName = profileJson.optString("name", "")
+        val name = if (rawName.isBlank() || rawName == "null") "" else rawName
+
         val profile = GithubProfileData(
             username = profileJson.optString("login"),
-            name = profileJson.optString("name"),
+            name = name,
             repositories = profileJson.optInt("public_repos"),
             followers = profileJson.optInt("followers"),
             following = profileJson.optInt("following")
