@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Dark Ink Rounded Background -->
+    <path
+        android:fillColor="#080B16"
+        android:pathData="M16,0h76c8.8,0 16,7.2 16,16v76c0,8.8 -7.2,16 -16,16h-76c-8.8,0 -16,-7.2 -16,-16v-76c0,-8.8 7.2,-16 16,-16z" />
+
+    <!-- Outer Cyan Accent Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M16,6h76c5.5,0 10,4.5 10,10v76c0,5.5 -4.5,10 -10,10h-76c-5.5,0 -10,-4.5 -10,-10v-76c0,-5.5 4.5,-10 10,-10z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#67E8F9" />
+
+    <!-- Pulse Waveform / Brackets -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,54 L44,40 L52,68 L64,40 L76,54"
+        android:strokeWidth="6"
+        android:strokeColor="#67E8F9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
