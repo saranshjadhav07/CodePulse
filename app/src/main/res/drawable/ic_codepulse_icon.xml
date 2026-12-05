@@ -7,17 +7,10 @@
     <!-- Dark Ink Background -->
     <path
         android:fillColor="#080B16"
-        android:pathData="M16,0h76c8.8,0 16,7.2 16,16v76c0,8.8 -7.2,16 -16,16h-76c-8.8,0 -16,-7.2 -16,-16v-76c0,-8.8 7.2,-16 16,-16z" />
+        android:pathData="M0,0h108v108h-108z" />
 
-    <!-- Outer Cyan Accent Ring -->
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M16,6h76c5.5,0 10,4.5 10,10v76c0,5.5 -4.5,10 -10,10h-76c-5.5,0 -10,-4.5 -10,-10v-76c0,-5.5 4.5,-10 10,-10z"
-        android:strokeWidth="2.5"
-        android:strokeColor="#67E8F9" />
-
-    <!-- Anubis Geometric Silhouette -->
-    <g android:translateY="4" android:translateX="10">
+    <!-- Anubis Geometric Silhouette (Centered & Scaled for Adaptive Icon Safe Zone) -->
+    <g android:translateY="8" android:translateX="14">
         <!-- Main Head & Snout -->
         <path
             android:fillColor="#67E8F9"
