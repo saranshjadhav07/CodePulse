@@ -5,6 +5,7 @@ import android.content.SharedPreferences
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -54,6 +55,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.saransh.codepulse.ui.theme.CodePulseTheme
@@ -175,24 +177,11 @@ fun SplashScreen(onTimeout: () -> Unit) {
             horizontalAlignment = Alignment.CenterHorizontally,
             modifier = Modifier.alpha(alphaAnim.value)
         ) {
-            Box(
-                modifier = Modifier
-                    .size(96.dp)
-                    .background(
-                        brush = Brush.linearGradient(
-                            colors = listOf(Cyan, Violet)
-                        ),
-                        shape = RoundedCornerShape(28.dp)
-                    ),
-                contentAlignment = Alignment.Center
-            ) {
-                Text(
-                    text = "CP",
-                    color = Ink,
-                    style = MaterialTheme.typography.headlineLarge,
-                    fontWeight = FontWeight.ExtraBold
-                )
-            }
+            Image(
+                painter = painterResource(id = R.drawable.ic_codepulse_icon),
+                contentDescription = "CodePulse Logo",
+                modifier = Modifier.size(96.dp)
+            )
 
             Spacer(modifier = Modifier.height(24.dp))
 

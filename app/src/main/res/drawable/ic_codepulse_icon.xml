@@ -4,7 +4,7 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Dark Ink Rounded Background -->
+    <!-- Dark Ink Background -->
     <path
         android:fillColor="#080B16"
         android:pathData="M16,0h76c8.8,0 16,7.2 16,16v76c0,8.8 -7.2,16 -16,16h-76c-8.8,0 -16,-7.2 -16,-16v-76c0,-8.8 7.2,-16 16,-16z" />
@@ -16,12 +16,30 @@
         android:strokeWidth="2.5"
         android:strokeColor="#67E8F9" />
 
-    <!-- Pulse Waveform / Brackets -->
-    <path
-        android:fillColor="#00000000"
-        android:pathData="M32,54 L44,40 L52,68 L64,40 L76,54"
-        android:strokeWidth="6"
-        android:strokeColor="#67E8F9"
-        android:strokeLineCap="round"
-        android:strokeLineJoin="round" />
+    <!-- Anubis Geometric Silhouette -->
+    <g android:translateY="4" android:translateX="10">
+        <!-- Main Head & Snout -->
+        <path
+            android:fillColor="#67E8F9"
+            android:pathData="M24,52 L42,46 L52,28 L58,18 L55,44 L46,52 L32,54 Z" />
+        <!-- Ear 1 -->
+        <path
+            android:fillColor="#67E8F9"
+            android:pathData="M48,32 L54,20 L59,22 L54,38 Z" />
+        <!-- Ear 2 -->
+        <path
+            android:fillColor="#A78BFA"
+            android:pathData="M55,30 L64,18 L70,21 L61,38 Z" />
+        <!-- Crown / Back Headdress -->
+        <path
+            android:fillColor="#A78BFA"
+            android:pathData="M52,42 L74,48 L68,76 L58,74 L52,50 Z" />
+        <!-- Collar Drop Flaps -->
+        <path
+            android:fillColor="#67E8F9"
+            android:pathData="M64,48 L80,54 L72,82 L64,80 Z" />
+        <path
+            android:fillColor="#A78BFA"
+            android:pathData="M40,54 L30,70 L24,78 L34,72 L44,58 Z" />
+    </g>
 </vector>
